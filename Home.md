@@ -1,0 +1,1 @@
+This project was created as a POC, because Launch Darkly does not have a Blazor WASM SDK solution.  This project uses their server SDK along with SignalR to implement a real-time solutions that updates the client without the use of JavaScript
